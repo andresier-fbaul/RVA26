@@ -1,0 +1,32 @@
+[gd_scene load_steps=7 format=3 uid="uid://dbi47scaxfd6u"]
+
+[ext_resource type="Texture2D" uid="uid://bu5rn5lqikp4r" path="res://as/louvre.jpg" id="1_t171y"]
+[ext_resource type="Texture2D" uid="uid://cvfhrr3o54qyw" path="res://as/icon.svg" id="2_l4wfy"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_wffx5"]
+radius = 5.0
+height = 10.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qhm6v"]
+transparency = 1
+cull_mode = 1
+albedo_texture = ExtResource("1_t171y")
+
+[sub_resource type="BoxMesh" id="BoxMesh_vn8n1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_frea2"]
+transparency = 1
+cull_mode = 1
+albedo_texture = ExtResource("2_l4wfy")
+uv1_scale = Vector3(9.015, 9.015, 9.015)
+
+[node name="Esfera-projColectivo-NOME" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_wffx5")
+surface_material_override/0 = SubResource("StandardMaterial3D_qhm6v")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+mesh = SubResource("BoxMesh_vn8n1")
+surface_material_override/0 = SubResource("StandardMaterial3D_frea2")
