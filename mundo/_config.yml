@@ -1,0 +1,24 @@
+title: O Mundo é Aumentado e Virtual
+# author:  — André Sier & Mónica Mendes, FBAUL, Dezembro 2026
+# email: your-email@domain.com
+description: > # this means to ignore newlines until "show_exerpts:"
+  O Mundo é Aumentado e Virtual: Exposição de Projectos desenvolvidos na disciplina de Realidades Virtual e Aumentada 2026-27,
+  no âmbito do Mestrado em Arte Multimédia, Faculdade de Belas-Artes, Universidade de Lisboa.
+
+# Header Links
+homepage: https://rva2026.wordpress.com/
+twitter_username: #example
+github_username:  andresier-fbaul
+linkedin_username: #example
+
+
+# publish on github.io
+url: "https://andresier-fbaul.github.io"
+baseurl: "/RVA26/mundo"
+
+# Build settings
+theme: jekyll-theme-portfolio
+
+plugins:
+ - jekyll-feed
+ - jekyll-seo-tag

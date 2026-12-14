@@ -1,0 +1,133 @@
+- name: Projectos Finais
+  icon: fas fa-terminal
+  projects:
+
+    - name: 3-Bit-Bubble - Miguel Bolotas
+      description: Apenas constituído pelas cores 3-Bit RGB, encontras-te numa pequena cidade movimentada. Estranha. Uma ilha no meio da escuridão. Mas, se te afastares, irás ver que tudo está dentro de uma bolha no meio de um oceano digital.
+      documentation: p/3-bit-bubble.html
+      image: 3-Bit-Bubble.png
+
+    - name: Trading Card Game (Belas-Artes) - Diogo Leal
+      description: Conceptualização e desenvolvimento de um protótipo de Trading Card Game em WebAR. O projeto reinterpreta duas obras escultóricas (um fauno e uma escultura partida sem descrição) da Faculdade de Belas-Artes sob a forma de cartas ilustradas — acompanhadas por uma obra original —, apresentando o seu processo criativo e animação, através de código QR.
+      documentation: p/trading-card-game.html
+      image: trading-card-game-diogoleal.png
+
+    - name: Addictions The Card Game - Gonçalo Silva
+      description: Uma forma de refletir sobre o impacto dos nossos hábitos e vícios na vida, através de um jogo de cartas que tem lugar no subconsciente do jogador.
+      documentation: p/addictions-card-game.html
+      image: Addictions-CardGame-GoncaloSilva.png
+
+    - name: Conversas no Pátio - Sandra Dias
+      description: Conversas no Pátio faz parte de um sistema de experiências transmedia que pretendo desenvolver durante o mestrado. Com o recurso à realidade aumentada proponho um dialogo com a comunidade escolar sobre o espaço comum e a forma como nos relacionamos com ele. Partindo da investigação sobre as espécies vegetais existentes no pátio de entrada da FBAUL criei uma experiência interativa que pretende guiar o utilizador pela exploração de três espécies de árvores existentes no espaço e incentivar a sua participação na construção de uma narrativa sonora.
+      documentation: p/conversas-no-patio.html
+      image: ConversasNoPatio-SandraDias.jpg
+
+    - name: Ferryman of the Galaxy - Gwyn
+      description: Ferryman of the Galaxy - Gwyn
+      documentation: p/ferryman-galaxy.html
+      image: ConversasNoPatio-SandraDias.jpg
+
+    - name: Crimson Sun - Leon
+      description: Escuro e escarlate interligam-se numa floresta enevoada, onde os únicos sinais de vida são os pinheiros distantes e uma casa vocal, inquieta. Uma experiência de realidade virtual, Crimson Sun convida o jogador a explorar salas escuras onde alguém, ou algo, deixou o seu rasto.
+      documentation: p/crimson-sun.html
+      image: crimsonsun.png
+
+
+
+
+
+
+- name: Realidade Aumentada
+  projects:
+
+    - name: Bolota aguarda - Miguel Bolotas
+      description: Pequeno projeto de realidade aumentada. Trata-se de uma foca chamada Bolota que aparece em cima de um tapete através do telemóvel.
+      image: AR-MiguelBolotas.png
+      documentation: p/ExeAR26.html
+
+
+    - name: Pokémon (Artivive) - Diogo Leal
+      description: Projeto de prototipagem - realizado com o Artivive - em realidade aumentada, aplicada a cartas colecionáveis do Trading Card Game de Pokémon, recorrendo a pequenos modelos para trazer vida às criaturas. Este trabalho serviu de ponte experimental para o projeto final.
+      image: AR-DiogoLeal.png
+      documentation: p/ExeAR26.html
+
+
+    - name: Treasure Hunt - Gonçalo Silva
+      description: Descobre a sequência dos guardiões que têm as chaves para desvendar o último segredo que todos andam à procura!!! Cada guardião irá dar-te uma pista da sua posição e no final quando todos estiverem reunidos, a verdade será revelada!
+      image: AR-GoncaloSilva.jpg
+      documentation: p/ExeAR26.html
+
+
+    - name: RA_Azulejos - Sandra Dias
+      description: A motivação para este projeto foi a relação entre tecnologia e património. O ponto de partida foi uma pesquisa por padrões de azulejo das fachadas de edifícios na Ericeira.     Passei depois à seleção de dois padrôes que me permitissem fazer uma animação 2D e uma modelação 3D de alguns desses elementos para utilizar na experiência de RA. Com a introdução de interatividade na experiência procurei que o utilizador pudesse ser direcionado para paginas web onde são revelados mais informações sobre conjunto de azulejos escolhidos. Alguns pormenores curiosos e datas de manufatura.
+      image: AR-SandraDias.jpg
+      documentation: p/ExeAR26.html
+
+    - name: Cartões Vivos no Browser - Gwyn
+      description: Neste exercício quis usar apenas o browser do telemóvel, sem instalar nenhuma aplicação. A câmara do dispositivo lê uma superfície plana — um cartão, um cartaz — e essa superfície ganha vida.
+      image: AR-Gwyn.webp
+      documentation: p/ExeAR26.html
+
+
+    - name: Auxílio Exterior - Leon
+      description: Comecei com um sketch e planeamento inicial do objeto, um lagarto surrealista, desmembrado e colorido. O design da cabeça inspirou o resto do “corpo”, que se resume a uma cauda e mão desmembradas. Após a modelagem com barro, água e pedaços de madeira (auxílios na inserção dos ossos), foi pintado com tinta acrílica, utilizadas cores desde o azul e verde, a vermelho, laranja e amarelo, e coberto com verniz para acrílicos glossy para uma melhor preservação e destaque da tinta.
+      image: AR-Leon.webp
+      documentation: p/ExeAR26.html
+
+
+
+
+
+
+
+
+- name: Realidade Virtual
+  projects:
+
+    - name: Planetas dentro de um Planeta - Miguel Bolotas
+      description: Pequeno cenário de realidade virtual para um projeto coletivo. Trata-se de um planeta escuro e estrelado com anéis a girar em torno de si, com outros planetas pequenos lá dentro às voltas nas suas orbitas.
+      image: Esfera-MiguelBolotas.png
+      documentation: p/ExeVR26.html
+
+    - name: Complicações - Diogo Leal
+      description: Criação de um ambiente esférico através do Godot para o exercício coletivo de Realidade Virtual. A peça conjuga uma ilustração criada para textura, uma luz “holofote” vermelha, uma ampulheta low-poly, texto e respetivas animações, de forma a evocar uma atmosfera bizarra e macabra.
+      image: Esfera-DiogoLeal.png
+      documentation: p/ExeVR26.html
+
+    - name: Forgotten Giant - Gonçalo Silva
+      description: Um mecha gigante que outrora foi um guerreiro, mas agora está abandonado num sítio remoto no meio da natureza como um símbolo do passado.
+      image: Esfera-GoncaloSilva.jpg
+      documentation: p/ExeVR26.html
+
+
+    - name: Coral no fundo do mar - Sandra Dias
+      description: Neste exercício recriei o ambiente virtual do fundo do mar com um coral a flutuar. Interessava-me explorar um ambiente aquático com luz e transparências e dar um leve movimento ao objeto no interior. Apliquei textura ao modelo do coral com as luzes do Godot.
+      image: Esfera-SandraDias.png
+      documentation: p/ExeVR26.html
+
+
+    - name: The Charm of Ink and Calligraphy - Gwyn
+      description: Para o exercício da esfera, quis criar um escritório de letrado que flutua numa paisagem tradicional chinesa pintada a tinta, usando materiais gráficos de jogos de VR que eu próprio desenhei e produzi. Abaixo do centro da esfera está um pequeno escritório chinês em miniatura. De pé no centro, o espectador olha para baixo e vê o escritório; olhando para cima e à volta, vê as montanhas pintadas a tinta.
+      image: VR-Gwyn.webp
+      documentation: p/ExeVR26.html
+
+
+    - name: Esfera VR - Leon
+      description: Começando com sketches simples, decidi criar uma esfera com elementos do Wild West, inspirado em aldeias como Butcher’s Creek e Valentine em Red Dead Remption 2. Como já me interessa e gosto de desenvolver modelos com a estética low poly, observada em jogos desenvolvidos para consolas antigas (PSP, PS2 e Gamecube), e este projeto necessita de modelos leves, senti que seria a oportunidade perfeita de criar um mundo pequeno, “spiky” e acolhedor.
+      image: VR-Leon.webp
+      documentation: p/ExeVR26.html
+
+
+
+
+
+- name: O Mundo é Aumentado e Virtual
+  projects:
+    - name: O Mundo é Aumentado e Virtual - texto da exposição
+      description: >
+          Em 1994, Paul Milgram e Fumio Kishino propuseram o continuum realidade-virtualidade: num extremo ficava o ambiente inteiramente real, no outro o inteiramente virtual, e entre os dois uma gradação de realidades mistas. (Ler mais, clique no link)
+      #github: Example/Example
+      #dockerhub: Example/Example
+      #icon: fas fa-file-medical-alt
+      image: exposRVA_2026_277x450.jpg
+      documentation: p/o-mundo-aumentado-e-virtual.html

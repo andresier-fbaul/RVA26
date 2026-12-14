@@ -1,0 +1,17 @@
+# frozen_string_literal: true
+source "https://rubygems.org"
+gemspec
+
+gem "jekyll", ENV["JEKYLL_VERSION"] if ENV["JEKYLL_VERSION"]
+
+gem "jekyll-remote-theme"
+
+gem "erb", "~> 6.0"
+
+gem "csv", "~> 3.3"
+
+gem "base64", "~> 0.3.0"
+
+gem "bigdecimal", "~> 4.1"
+
+gem "webrick", "~> 1.9"
